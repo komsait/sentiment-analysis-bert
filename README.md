@@ -1,18 +1,18 @@
-# 🤖 Sentiment Analysis Web App
+# Sentiment Analysis Web App
 
 A professional FastAPI web application for sentiment analysis using BERT model with a modern, responsive UI built with TailwindCSS.
 
-## ✨ Features
+## Features
 
 - **AI-Powered Analysis**: Uses fine-tuned BERT model for accurate sentiment detection
 - **Modern UI/UX**: Beautiful gradient design with glass-morphism effects
 - **Real-time Results**: Instant sentiment analysis with confidence scores
 - **Responsive Design**: Works perfectly on desktop, tablet, and mobile devices
-- **4 Sentiment Categories**: Positive, Negative, Neutral, and Irrelevant
+- **3 Sentiment Categories**: Positive, Negative, and Neutral
 - **Visual Feedback**: Color-coded results with emojis and animated progress bars
 - **Smooth Animations**: Engaging user experience with CSS transitions
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -34,10 +34,10 @@ A professional FastAPI web application for sentiment analysis using BERT model w
 
 3. **Download the BERT model** (Required - 437MB)
    
-   **📥 Download from Google Drive:**
+   ** Download from Google Drive:**
    [Download Model Files](https://drive.google.com/drive/folders/1x6U2OcmFU1PT3lK0VsnVO2rEAG5D6AGM?usp=sharing)
    
-   **📋 Setup Instructions:**
+   ** Setup Instructions:**
    1. Click the link above to open Google Drive
    2. Download all 6 model files individually, or select all and download as a zip
    3. Create a `bert_sentiment_model/` folder in your project root
@@ -53,22 +53,22 @@ A professional FastAPI web application for sentiment analysis using BERT model w
    http://127.0.0.1:8000
    ```
 
-## 📥 Model Download Instructions
+## Model Download Instructions
 
 The BERT model files are **not included** in this repository due to their large size (437MB). You need to download them separately:
 
-### 🤖 Required Model Files
+### Required Model Files
 ```
 bert_sentiment_model/
 ├── config.json              # Model configuration
-├── model.safetensors        # Model weights (437MB) ⚠️
+├── model.safetensors        # Model weights (437MB) 
 ├── special_tokens_map.json  # Special token mappings
 ├── tokenizer_config.json    # Tokenizer configuration
 ├── training_args.bin        # Training arguments
 └── vocab.txt               # Vocabulary file
 ```
 
-### 📋 Download Steps
+### Download Steps
 
 1. **Click the download link** in the installation section above
 2. **Download the zip file** to your computer
@@ -89,7 +89,7 @@ bert_sentiment_model/
 
 5. **Test the installation** by running the app - it should load without errors
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Sentiment-Analysis/
@@ -107,23 +107,22 @@ Sentiment-Analysis/
     └── ... (other model files)
 ```
 
-## 🎯 Usage
+## Usage
 
 1. **Enter Text**: Type or paste any text in the textarea
 2. **Analyze**: Click the "🔍 Analyze Sentiment" button
 3. **View Results**: See the sentiment prediction with confidence score
 4. **Try Again**: Click "← Analyze another text" to analyze more content
 
-## 🎨 Sentiment Categories
+## Sentiment Categories
 
 | Sentiment | Emoji | Color | Description |
 |-----------|-------|-------|-------------|
 | **Positive** | 🟢 | Green | Happy, optimistic, favorable content |
 | **Negative** | 🔴 | Red | Sad, angry, unfavorable content |
 | **Neutral** | 🔵 | Blue | Objective, factual, balanced content |
-| **Irrelevant** | ⚪ | Gray | Off-topic or unclear content |
 
-## 🔧 API Endpoints
+## API Endpoints
 
 ### Web Interface
 - `GET /` - Main web application interface
@@ -137,7 +136,7 @@ Sentiment-Analysis/
   ```
 - `GET /health` - Health check endpoint
 
-## 🛠️ Technical Details
+## Technical Details
 
 - **Backend**: FastAPI with Python
 - **Frontend**: HTML5, TailwindCSS, Vanilla JavaScript
@@ -145,7 +144,7 @@ Sentiment-Analysis/
 - **Server**: Uvicorn ASGI server
 - **Styling**: Modern CSS with glass-morphism and gradient effects
 
-## 🎭 Customization
+## Customization
 
 ### Changing Model Labels
 Edit the `LABEL_MAPPING` in `app.py` to customize sentiment categories:
@@ -164,7 +163,7 @@ LABEL_MAPPING = {
 - Edit `static/style.css` for additional styles
 - Update TailwindCSS classes for design tweaks
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -184,21 +183,3 @@ LABEL_MAPPING = {
    pip install -r requirements.txt --force-reinstall
    ```
 
-## 📊 Performance
-
-- **Model Loading**: ~5-10 seconds on first startup
-- **Prediction Speed**: ~100-500ms per text analysis
-- **Memory Usage**: ~1-2GB RAM for model + application
-- **Supported Text Length**: Up to 512 tokens (BERT limit)
-
-## 🤝 Contributing
-
-Feel free to submit issues, feature requests, or pull requests to improve this application!
-
-## 📄 License
-
-This project is open source and available under the MIT License.
-
----
-
-**Built with ❤️ using FastAPI, BERT, and TailwindCSS**
